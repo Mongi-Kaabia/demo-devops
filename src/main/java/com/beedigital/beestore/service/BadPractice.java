@@ -37,4 +37,4 @@ public class BadPractice {
 
         System.out.println(value);
     }
-}
+}   
