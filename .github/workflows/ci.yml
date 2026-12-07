@@ -3,9 +3,9 @@ name: CI BeeStore
 
 on:
   push:
-    branches: ["main", "tp*"]
+    branches: ["master", "tp*"]
   pull_request:
-    branches: ["main"]
+    branches: ["master"]
 
 jobs:
   build-test:
@@ -43,7 +43,7 @@ jobs:
   docker:
     name: Image Docker
     needs: build-test
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
 
     steps:
