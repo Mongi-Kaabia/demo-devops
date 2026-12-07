@@ -41,8 +41,8 @@ pipeline {
             steps {
                 sh '''mvn -B sonar:sonar \
                 -Dsonar.host.url=https://sonarcloud.io \
-                -Dsonar.organization=VOTRE-ORGANISATION \
-                -Dsonar.projectKey=VOTRE-ORGANISATION_beestore'''
+                -Dsonar.organization=mongi-kaabia \
+                -Dsonar.projectKey=Mongi-Kaabia_demo-devops'''
             }
         }
 
